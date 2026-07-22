@@ -6,8 +6,8 @@ A responsive recreation of the **Accredian Enterprise** landing page built using
 
 ## 🚀 Live Demo
 
-- **Live Website:** <YOUR_VERCEL_URL>
-- **GitHub Repository:** <YOUR_GITHUB_REPO_URL>
+- **Live Website:** https://accredian-enterprise-eosin-mu.vercel.app/
+- **GitHub Repository:** https://github.com/Ekanshiganglas/accredian-enterprise
 
 ---
 
